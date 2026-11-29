@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuizSpark | Smart Quiz & Exam Preparation</title><link rel="stylesheet" href="style.css">
+</head><body>
+<header class="navbar"><a class="brand" href="#home"><span class="mark">Q</span> QuizSpark</a><nav><a href="#home">Home</a><a href="#leaderboard">Leaderboard</a></nav></header>
+<main>
+<section class="hero section" id="home"><div>
+<p class="eyebrow">SMART QUIZ &amp; EXAM PREPARATION</p><h1>Prepare smarter.<br><span>Perform better.</span></h1>
+<p class="intro">Practice subject-wise questions, challenge yourself with timed tests and learn from every answer.</p>
+<div class="benefits"><span>✓ Instant results</span><span>✓ Clear explanations</span><span>✓ Track your score</span></div>
+<a class="primary" href="#practice">GET STARTED →</a></div>
+<div class="progress-card"><div class="top"><span>YOUR PROGRESS</span><span class="live">● LIVE</span></div><div class="ring"><b>85%</b></div><h3>Keep learning</h3><p>Small steps lead to big results.</p><div class="stars">✦　✦　✦</div><div class="target">🎯</div></div></section>
+<section class="section soft" id="practice"><div class="heading"><p class="eyebrow">GET STARTED</p><h2>Choose your practice test</h2><p>Pick a subject and start learning</p></div>
+<form id="setup"><label>Student name<input id="name" placeholder="Enter your name" required maxlength="40"></label>
+<label>Select subject<select id="subject"><option>C Programming</option><option>Java</option><option>Python</option><option>HTML & CSS</option><option>DBMS</option></select></label>
+<label>Number of questions<select id="count"><option value="5">5 Questions</option><option value="10">10 Questions</option><option value="15">15 Questions</option></select></label>
+<button class="primary wide">Start quiz →</button></form></section>
+<section class="section quiz" id="quiz"><div class="quizhead"><div><p class="eyebrow">YOUR TEST</p><h2 id="quiztitle">C Programming Quiz</h2></div><div class="timer"><small>TIME LEFT</small><b id="time">05:00</b></div></div>
+<div class="meta"><span id="position"></span><span id="answered"></span></div><div class="qcard"><div class="qtag"><span id="qnum">QUESTION 01</span><span>MCQ</span></div><h3 id="question">Question appears here</h3><div id="options"></div><p id="feedback"></p></div>
+<div class="actions"><button class="secondary" id="prev">← Previous</button><div><button class="secondary" id="next">Next question →</button> <button class="primary" id="submit" type="button">Submit test</button></div></div><div class="result" id="result" hidden></div></section>
+<section class="section soft" id="leaderboard"><div class="heading"><p class="eyebrow">TOP PERFORMERS</p><h2>Leaderboard</h2><p>See how you are progressing</p></div><div class="tablewrap"><table><thead><tr><th>STUDENT</th><th>SUBJECT</th><th>SCORE</th></tr></thead><tbody id="scores"><tr><td colspan="3" class="empty">No attempts yet. Be the first to take a quiz!</td></tr></tbody></table></div></section>
+</main><footer>QuizSpark · Learn, practice and improve.<br><small>Smart Quiz &amp; Exam Preparation Platform</small></footer><script src="script.js"></script></body></html>
